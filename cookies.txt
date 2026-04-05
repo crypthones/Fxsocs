@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+viewer.akbim.net	TRUE	/	FALSE	1999999999	userId	%3DMDMwADM
+viewer.akbim.net	TRUE	/	FALSE	1999999999	folderHash	eQTCbf4zORkGNx%2BZvja%2BvBNR3%2BiPCC54cljSqJ68qtytM0TOHB9E787U%2BavbglB%2FslMkDdWjU0D4hDEY%2BzFjREqUHPjJCCxaGP7Nw2XGOXg%3D
+viewer.akbim.net	TRUE	/	FALSE	1999999999	template	%3D%3DQbhhXZ
+

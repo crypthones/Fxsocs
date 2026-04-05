@@ -1,0 +1,8 @@
+-O /storage/emulated/0/HTTrack/Websites/projectt -A25000k%Px%q0u1s2%s%u%fDaK0H0N0p3 https://viewer.akbim.net/viewer/viewMessage?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIwMDAwMyIsImZvbGRlckhhc2giOiJlUVRDYmY0ek9Sa0dOeCtadmphK3ZCTlIzK2lQQ0M1NGNsalNxSjY4cXR5dE0wVE9IQjlFNzg3VSthdmJnbEIvc2xNa0RkV2pVMEQ0aERFWSt6RmpSRXFVSFBqSkNDeGFHUDdOdzJYR09YZz0iLCJ0ZW1wbGF0ZSI6ImV4YW0iLCJleHAiOjE3NzYwMDI3MjV9.ESCgK6_bnJtD4GkxQSNrAeWsUoGCKCYosLJP4aV3zpw +*.png +*.gif +*.jpg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2017], %s -->" -%l LANGUAGE_ISO,*
+File generated automatically on Sun, 05 Apr 2026 20:37:40, do NOT edit
+
+To update a mirror, just launch httrack without any parameters
+The existing cache will be used (and modified)
+To have other options, retype all parameters and launch HTTrack
+To continue an interrupted mirror, just launch httrack without any parameters
+
